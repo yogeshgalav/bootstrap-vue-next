@@ -1,7 +1,7 @@
 {
   "name": "@bootstrap-vue-next/nuxt",
   "description": "Nuxt Module for BootstrapVueNext",
-  "version": "0.16.5",
+  "version": "0.16.6",
   "license": "MIT",
   "author": {
     "name": "Issayah",
@@ -22,10 +22,10 @@
   "types": "./dist/types.d.ts",
   "scripts": {
     "prepack": "nuxt-module-build build",
-    "dev": "nuxi dev playground --port 3030",
-    "build": "pnpm run dev:prepare && pnpm run dev:build && pnpm run prepack",
-    "dev:build": "nuxi build playground",
-    "dev:prepare": "nuxt-module-build build --stub && nuxt-module-build prepare && nuxi prepare playground",
+    "dev": "node init && nuxi dev playground --port 3030",
+    "build": "node init && pnpm run dev:prepare && pnpm run dev:build && pnpm run prepack",
+    "dev:build": "node init && nuxi build playground",
+    "dev:prepare": "node init && nuxt-module-build build --stub && nuxt-module-build prepare && nuxi prepare playground",
     "lint": "eslint --ext .js,.ts,.vue --ignore-path ../../.gitignore --fix",
     "test:lint": "eslint --ext .js,.ts,.vue --ignore-path ../../.gitignore"
   },

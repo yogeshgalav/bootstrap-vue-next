@@ -4,8 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vitepress dev --port 8000",
-    "build": "cross-env NODE_OPTIONS=--max-old-space-size=4096 vitepress build",
+    "dev": "node init && vitepress dev --port 8000",
+    "build": "node init && cross-env NODE_OPTIONS=--max-old-space-size=4096 vitepress build",
     "preview": "vitepress preview",
     "lint": "eslint --ext .js,.ts,.vue --ignore-path ../../.gitignore --fix src",
     "test:lint": "eslint --ext .js,.ts,.vue --ignore-path ../../.gitignore src",

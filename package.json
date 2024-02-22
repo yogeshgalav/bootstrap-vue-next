@@ -24,8 +24,8 @@
   ],
   "scripts": {
     "prepare": "husky install && turbo run build",
-    "dev": "turbo run dev --parallel",
-    "build": "turbo run build",
+    "dev": "node init && turbo run dev --parallel",
+    "build": "node init && turbo run build",
     "lint": "turbo run lint",
     "test:lint": "turbo run test:lint",
     "test:unit": "turbo run test:unit",
@@ -36,8 +36,10 @@
     "test:ci": "turbo run test:ci"
   },
   "devDependencies": {
+    "dotenv": "^8.2.0",
     "husky": "^9.0.10",
     "lint-staged": "^15.2.2",
+    "node-fetch": "^3.3.2",
     "turbo": "latest"
   },
   "engines": {
